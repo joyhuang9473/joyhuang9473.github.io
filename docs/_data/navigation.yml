@@ -1,0 +1,22 @@
+# main links links
+main:
+  - title: "Publications"
+    url: /publications/
+
+  - title: "Awards"
+    url: /awards/    
+
+  - title: "Patents"
+    url: /patents/    
+    
+  # - title: "Projects"
+  #   url: /projects/
+        
+  # - title: "Blog Posts"
+  #   url: /year-archive/
+    
+  # - title: "CV"
+  #   url: /cv/
+    
+  # - title: "Guide"
+  #   url: /markdown/
